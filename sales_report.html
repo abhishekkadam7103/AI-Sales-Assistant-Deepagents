@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chinook | Sales assistant replay</title>
+<style>
+*{{box-sizing:border-box}}
+body{{margin:0;background:#e8eeed;color:#123334;font:17px/1.5 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}}
+main{{max-width:1024px;margin:auto}}
+section{{background:#fff;margin:0 0 22px;overflow:hidden}}
+header,footer,.row{{display:flex;align-items:center;justify-content:space-between;gap:20px}}
+header{{background:#0c3435;color:white;padding:19px 34px;font-weight:600;font-size:19px}}
+small,aside span{{font:600 12px/1.4 "Segoe UI",sans-serif;letter-spacing:1.7px;text-transform:uppercase}}
+header small{{color:#a0e7ce}}
+i{{font-style:normal;color:#84ddbc;margin-right:11px;font-size:24px}}
+article{{padding:30px 36px 32px}}
+h1,h2,p{{margin:0}}
+h1,h2{{font-size:32px;letter-spacing:-1px;line-height:1.25;margin:3px 0 7px}}
+p{{color:#496565;font-size:17px}}
+article small{{color:#197063}}
+.row{{align-items:stretch;margin-top:24px}}
+table{{width:100%;border-collapse:collapse;text-align:left}}
+th{{font-size:14px;color:#486566;font-weight:600;background:#eff5f4}}
+th,td{{padding:12px 16px;border-bottom:1px solid #d8e5e2}}
+td:last-child,th:last-child{{text-align:right;font-weight:600}}
+aside{{background:#def6ea;color:#0a473c;min-width:29%;padding:22px 24px;border-radius:10px}}
+strong{{font-size:44px;display:block;letter-spacing:-1.4px;line-height:1.35;margin-bottom:8px}}
+aside p{{font-size:15px;color:#236556}}
+footer{{background:#f2f6f5;padding:18px 36px;font-size:16px}}
+footer span{{color:#496565}}
+b{{color:#087057}}
+code{{font:16px Consolas,monospace}}
+blockquote{{margin:22px 0 0;padding:14px 20px;background:#eff8f4;border-left:4px solid #35a58a}}
+blockquote small{{display:block;margin-bottom:5px}}
+#checks table{{margin-top:20px}}
+@media(max-width:700px){{
+.row,footer{{display:block}}aside{{margin-top:18px}}article,footer,header{{padding:18px}}
+table,code{{font-size:13px}}td,th{{padding:10px 5px}}h1,h2{{font-size:25px}}footer span{{display:block}}
+header small{{font-size:10px}}#checks article{{overflow-x:auto}}
+}}
+</style>
+<main>
+<section id="quote">
+<header><div><i>≋</i> Chinook &nbsp; / &nbsp; Sales assistant</div><small>Offline replay &nbsp; · &nbsp; 01 / 02</small></header>
+<article>
+<small>Request for quote &nbsp; / &nbsp; 75 tracks</small>
+<h1>Northern Lights Cafes</h1>
+<p>Morgan Vale requested two genres and ten best sellers for a chain of themed cafés.</p>
+<div class="row">
+<table><thead><tr><th>Selection</th><th>Tracks</th><th>Line total</th></tr></thead>
+<tbody>{rows}</tbody></table>
+<aside><span>Quote total</span><strong>${total:.2f}</strong><p>${subtotal:.2f} subtotal<br>10% volume discount</p></aside>
+</div>
+</article>
+<footer><strong style="font:600 16px 'Segoe UI',sans-serif;letter-spacing:0;margin:0">Jane Peacock’s territory</strong><span>{customers} customers &nbsp; / &nbsp; {invoices} invoices &nbsp; / &nbsp; ${revenue:.2f} revenue</span></footer>
+</section>
+<section id="checks">
+<header><div><i>≋</i> Chinook &nbsp; / &nbsp; Sales assistant</div><small>Offline replay &nbsp; · &nbsp; 02 / 02</small></header>
+<article>
+<small>Deep Agents &nbsp; / &nbsp; Human review</small>
+<h2>What changed after approval?</h2>
+<p>Each tool paused before writing. The replay checked the saved records after each decision.</p>
+<table><thead><tr><th>Tool</th><th>Scripted decision</th><th>Records</th><th>Check</th></tr></thead>
+<tbody>{events}</tbody></table>
+<blockquote><small>Saved draft &nbsp; / &nbsp; Mock inbox</small>{draft}</blockquote>
+</article>
+<footer><b>Read-only SQL blocked the update</b><span>Temporary data &nbsp; / &nbsp; No email sent</span></footer>
+</section>
+</main>
+</html>
