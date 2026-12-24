@@ -39,17 +39,16 @@ from langchain.chat_models import init_chat_model
 # Requires ANTHROPIC_API_KEY in .env
 # streaming=True keeps long responses (like a big write_file call) from hitting
 # the timeout: the reply arrives in chunks, so the connection never sits idle.
-model = init_chat_model("anthropic:claude-haiku-4-5", timeout=60, max_retries=2, streaming=True)
+#model = init_chat_model("anthropic:claude-haiku-4-5", timeout=60, max_retries=2, streaming=True)
 
 # A more capable model for steps that need stronger reasoning
-strong_model = init_chat_model(
-    "anthropic:claude-sonnet-5-5", timeout=120, max_retries=2, streaming=True
-)
+#    "anthropic:claude-sonnet-5-5", timeout=120, max_retries=2, streaming=True
+#)
 
 # ═══ Alternative Models (comment out default above, uncomment one below) ═════
 # model = init_chat_model("anthropic:claude-sonnet-5-5")
-# model = init_chat_model("openai:gpt-6-luna", use_responses_api=True)
-# strong_model = init_chat_model("openai:gpt-6.1-sol", use_responses_api=True)
+model = init_chat_model("openai:gpt-6-luna", use_responses_api=True)
+strong_model = init_chat_model("openai:gpt-6-luna", use_responses_api=True)
 
 # ═══ Open-Source / Alternative Hosted Models ══════════════════════════════════
 
